@@ -1,0 +1,639 @@
+{
+  "MetaData": {
+    "Timestamp": "2026.03.17-22.25.50",
+    "MapName": "UEDPIE_0_ghar__01",
+    "RHIName": "D3D12"
+  },
+  "StatCounters": {
+    "FPS": 27.58,
+    "TotalFrameTime_ms": 36.26,
+    "GameThreadTime_ms": 7.05,
+    "RenderThreadTime_ms": 36.22,
+    "GPUFrameTime_ms": 35.11,
+    "DrawCalls": 384,
+    "PrimitivesDrawn": 86286
+  },
+  "MemoryStats": {
+    "AvailablePhysicalMemory_MB": 1588.97,
+    "UsedPhysicalMemory_MB": 2766.48,
+    "AllocatedTextureMemory_MB": 4465.1,
+    "LargestContiguousAllocation_MB": 947.54
+  },
+  "Performance_Analysis": {
+    "Estimated_Editor_Overhead_ms": 3.37,
+    "CPU_Game_Logic": {
+      "WorldTickTime": 1.2,
+      "TickTime": 0.96
+    },
+    "CPU_Render_Thread_And_RHI": {
+      "TotalSceneRenderingTime": 180.06,
+      "InitViewsTime": 174.74,
+      "OcclusionSubmittedFence_Wait": 30.95
+    },
+    "GPU_Rendering_Passes": {
+      "Status": "Success_OptimizedForAI",
+      "Passes": [
+        {
+          "Pass": "Frame 56458",
+          "Time_ms": 35.54
+        },
+        {
+          "Pass": "FRDGBuilder::Execute",
+          "Time_ms": 33.82,
+          "SubPasses": [
+            {
+              "Pass": "Scene",
+              "Time_ms": 33.6,
+              "SubPasses": [
+                {
+                  "Pass": "Nanite::VisBuffer",
+                  "Time_ms": 1.82,
+                  "SubPasses": [
+                    {
+                      "Pass": "Nanite::DrawGeometry",
+                      "Time_ms": 1.82,
+                      "SubPasses": [
+                        {
+                          "Pass": "MainPass",
+                          "Time_ms": 1.38,
+                          "SubPasses": [
+                            {
+                              "Pass": "HW Rasterize (Triangles)",
+                              "Time_ms": 0.94
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Pass": "NaniteBasePass",
+                  "Time_ms": 0.63,
+                  "SubPasses": [
+                    {
+                      "Pass": "Nanite::EmitDepthTargets",
+                      "Time_ms": 0.63
+                    }
+                  ]
+                },
+                {
+                  "Pass": "LumenSceneLighting",
+                  "Time_ms": 0.86,
+                  "SubPasses": [
+                    {
+                      "Pass": "DirectLighting",
+                      "Time_ms": 0.52
+                    }
+                  ]
+                },
+                {
+                  "Pass": "BasePass",
+                  "Time_ms": 1.92,
+                  "SubPasses": [
+                    {
+                      "Pass": "BasePassParallel",
+                      "Time_ms": 0.61,
+                      "SubPasses": [
+                        {
+                          "Pass": "ParallelDraw (Index: 0, Num: 1)",
+                          "Time_ms": 0.61
+                        }
+                      ]
+                    },
+                    {
+                      "Pass": "NaniteBasePass",
+                      "Time_ms": 1.3,
+                      "SubPasses": [
+                        {
+                          "Pass": "Nanite::BasePass",
+                          "Time_ms": 1.3,
+                          "SubPasses": [
+                            {
+                              "Pass": "ShadeGBufferCS",
+                              "Time_ms": 1.16
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Pass": "DiffuseIndirectAndAO",
+                  "Time_ms": 9.86,
+                  "SubPasses": [
+                    {
+                      "Pass": "LumenScreenProbeGather",
+                      "Time_ms": 8.67,
+                      "SubPasses": [
+                        {
+                          "Pass": "UpdateRadianceCaches",
+                          "Time_ms": 1.21,
+                          "SubPasses": [
+                            {
+                              "Pass": "TraceFromProbes Res=32x32",
+                              "Time_ms": 0.82
+                            }
+                          ]
+                        },
+                        {
+                          "Pass": "TraceScreen(Scene)",
+                          "Time_ms": 0.68
+                        },
+                        {
+                          "Pass": "TraceMeshSDFs(Scene)",
+                          "Time_ms": 0.62
+                        },
+                        {
+                          "Pass": "TraceVoxels",
+                          "Time_ms": 0.99
+                        },
+                        {
+                          "Pass": "ShortRangeAO_ScreenSpace(Rays=4)",
+                          "Time_ms": 0.61
+                        },
+                        {
+                          "Pass": "Integrate",
+                          "Time_ms": 1.86,
+                          "SubPasses": [
+                            {
+                              "Pass": "SupportImportanceSampleBRDF",
+                              "Time_ms": 1.33
+                            }
+                          ]
+                        },
+                        {
+                          "Pass": "TemporalReprojection(2061x1248)",
+                          "Time_ms": 0.89
+                        }
+                      ]
+                    },
+                    {
+                      "Pass": "TranslucencyVolumeLighting",
+                      "Time_ms": 1.19,
+                      "SubPasses": [
+                        {
+                          "Pass": "TraceVoxels 3x3",
+                          "Time_ms": 0.85
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Pass": "RenderDeferredLighting",
+                  "Time_ms": 5.66,
+                  "SubPasses": [
+                    {
+                      "Pass": "Lights",
+                      "Time_ms": 4.5,
+                      "SubPasses": [
+                        {
+                          "Pass": "DirectLighting",
+                          "Time_ms": 4.5,
+                          "SubPasses": [
+                            {
+                              "Pass": "VirtualShadowMapProjectionMaskBits",
+                              "Time_ms": 1.68,
+                              "SubPasses": [
+                                {
+                                  "Pass": "VirtualShadowMapProjection(Input:Substrate)",
+                                  "Time_ms": 1.68
+                                }
+                              ]
+                            },
+                            {
+                              "Pass": "BatchedLights",
+                              "Time_ms": 1.85
+                            },
+                            {
+                              "Pass": "UnbatchedLights",
+                              "Time_ms": 0.8,
+                              "SubPasses": [
+                                {
+                                  "Pass": "UEDPIE_0_ghar__01.SpotLight2",
+                                  "Time_ms": 0.8
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "Pass": "DiffuseIndirectAndAO",
+                      "Time_ms": 0.81,
+                      "SubPasses": [
+                        {
+                          "Pass": "DiffuseIndirectComposite(ScreenProbeGather)(Simple) 2061x1248 1 draw",
+                          "Time_ms": 0.81
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Pass": "Translucency",
+                  "Time_ms": 2.1,
+                  "SubPasses": [
+                    {
+                      "Pass": "RenderTranslucency",
+                      "Time_ms": 0.73,
+                      "SubPasses": [
+                        {
+                          "Pass": "Translucency(AfterDOF Parallel) 2061x1248",
+                          "Time_ms": 0.72,
+                          "SubPasses": [
+                            {
+                              "Pass": "ParallelDraw (Index: 0, Num: 1)",
+                              "Time_ms": 0.72
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "Pass": "Distortion",
+                      "Time_ms": 1.37,
+                      "SubPasses": [
+                        {
+                          "Pass": "Rough Refraction View0 1 draw",
+                          "Time_ms": 1.27
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Pass": "PostProcessing",
+                  "Time_ms": 8.6,
+                  "SubPasses": [
+                    {
+                      "Pass": "TemporalSuperResolution(sg.AntiAliasingQuality=3) 2061x1248 -> 2061x1248",
+                      "Time_ms": 7.86,
+                      "SubPasses": [
+                        {
+                          "Pass": "TSR DilateVelocity(#0 MotionBlurDirections=0 ReprojectionField OutputIsMoving) 2061x1248",
+                          "Time_ms": 0.57
+                        },
+                        {
+                          "Pass": "TSR DecimateHistory(#3 ReprojectMoire ReprojectResurrection) 2061x1248",
+                          "Time_ms": 0.59
+                        },
+                        {
+                          "Pass": "TSR RejectShading(#49 TileSize=26 PaddingCostMultiplier=1.5 WaveSize=32 VALU=32bit FlickeringFramePeriod=0.896477 Resurrection) 2061x1248",
+                          "Time_ms": 3.66
+                        },
+                        {
+                          "Pass": "TSR UpdateHistory(#3 Quality=Epic R11G11B10 ReprojectionField SupportLensDistortion) 4122x2496",
+                          "Time_ms": 2.53
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Pass": "FRDGBuilder::Execute",
+              "Time_ms": 1.47,
+              "SubPasses": [
+                {
+                  "Pass": "SlateUI Title = VRCTemplate - Unreal Editor",
+                  "Time_ms": 1.44,
+                  "SubPasses": [
+                    {
+                      "Pass": "ElementBatch",
+                      "Time_ms": 1.26
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Scene_Context": {
+    "Geometry_Analysis": {
+      "TotalVisibleActors": 1685,
+      "TotalInstancedMeshComponents": 0,
+      "Top10_Heaviest_StaticMeshes": [
+        {
+          "Actor": "StaticMeshActor_UAID_2C4D54454AF399C002_1854036166",
+          "Asset": "SM_Fence02",
+          "Triangles": 23550,
+          "NaniteEnabled": true,
+          "Mobility": "Static",
+          "HasMaskedOrTranslucentMaterial": false,
+          "HasWorldPositionOffset": false,
+          "BoundsVolumeApprox": 1.63,
+          "Materials": [
+            "MI_Fence02"
+          ]
+        },
+        {
+          "Actor": "StaticMeshActor_UAID_2C4D54454AF399C002_1793027165",
+          "Asset": "SM_DirtMound01",
+          "Triangles": 15166,
+          "NaniteEnabled": true,
+          "Mobility": "Static",
+          "HasMaskedOrTranslucentMaterial": false,
+          "HasWorldPositionOffset": false,
+          "BoundsVolumeApprox": 29.77,
+          "Materials": [
+            "MI_DirtMound01"
+          ]
+        },
+        {
+          "Actor": "StaticMeshActor_UAID_2C4D54454AF399C002_1937945174",
+          "Asset": "SM_Tree04",
+          "Triangles": 12844,
+          "NaniteEnabled": true,
+          "Mobility": "Static",
+          "HasMaskedOrTranslucentMaterial": false,
+          "HasWorldPositionOffset": false,
+          "BoundsVolumeApprox": 68.73,
+          "Materials": [
+            "MI_TreeSculpt04"
+          ]
+        },
+        {
+          "Actor": "BP_Tree04_C_UAID_2C4D54454AF3F3BF02_1622713004",
+          "Asset": "SM_Tree04",
+          "Triangles": 12844,
+          "NaniteEnabled": true,
+          "Mobility": "Movable",
+          "HasMaskedOrTranslucentMaterial": false,
+          "HasWorldPositionOffset": false,
+          "BoundsVolumeApprox": 543.02,
+          "Materials": [
+            "MI_TreeSculpt04"
+          ]
+        },
+        {
+          "Actor": "BP_Tree04_C_UAID_2C4D54454AF3F3BF02_1622712003",
+          "Asset": "SM_Tree04",
+          "Triangles": 12844,
+          "NaniteEnabled": true,
+          "Mobility": "Movable",
+          "HasMaskedOrTranslucentMaterial": false,
+          "HasWorldPositionOffset": false,
+          "BoundsVolumeApprox": 69.25,
+          "Materials": [
+            "MI_TreeSculpt04"
+          ]
+        },
+        {
+          "Actor": "StaticMeshActor_UAID_2C4D54454AF399C002_2065090180",
+          "Asset": "SM_TreeSculpt02",
+          "Triangles": 10012,
+          "NaniteEnabled": true,
+          "Mobility": "Static",
+          "HasMaskedOrTranslucentMaterial": false,
+          "HasWorldPositionOffset": false,
+          "BoundsVolumeApprox": 897.46,
+          "Materials": [
+            "MI_TreeSculpt02"
+          ]
+        },
+        {
+          "Actor": "StaticMeshActor_UAID_2C4D54454AF399C002_2083073181",
+          "Asset": "SM_TreeSculpt02",
+          "Triangles": 10012,
+          "NaniteEnabled": true,
+          "Mobility": "Static",
+          "HasMaskedOrTranslucentMaterial": false,
+          "HasWorldPositionOffset": false,
+          "BoundsVolumeApprox": 507.86,
+          "Materials": [
+            "MI_TreeSculpt02"
+          ]
+        },
+        {
+          "Actor": "StaticMeshActor_UAID_2C4D54454AF399C002_2032841179",
+          "Asset": "SM_TreeSculpt02",
+          "Triangles": 10012,
+          "NaniteEnabled": true,
+          "Mobility": "Static",
+          "HasMaskedOrTranslucentMaterial": false,
+          "HasWorldPositionOffset": false,
+          "BoundsVolumeApprox": 380.54,
+          "Materials": [
+            "MI_TreeSculpt02"
+          ]
+        },
+        {
+          "Actor": "StaticMeshActor_UAID_2C4D54454AF399C002_1891130171",
+          "Asset": "SM_TreeSculpt02",
+          "Triangles": 10012,
+          "NaniteEnabled": true,
+          "Mobility": "Static",
+          "HasMaskedOrTranslucentMaterial": false,
+          "HasWorldPositionOffset": false,
+          "BoundsVolumeApprox": 382.32,
+          "Materials": [
+            "MI_TreeSculpt02"
+          ]
+        },
+        {
+          "Actor": "BP_Tree04_C_UAID_2C4D54454AF3F3BF02_1622713004",
+          "Asset": "SM_Tree04_Twigs",
+          "Triangles": 9705,
+          "NaniteEnabled": true,
+          "Mobility": "Movable",
+          "HasMaskedOrTranslucentMaterial": false,
+          "HasWorldPositionOffset": false,
+          "BoundsVolumeApprox": 999.51,
+          "Materials": [
+            "MI_TreeSculpt04_Twigs"
+          ]
+        }
+      ]
+    },
+    "Lighting_Analysis": {
+      "TotalVisibleLights": 14,
+      "ShadowCastingLights": 1,
+      "PointLights": 14,
+      "SpotLights": 0,
+      "DirectionalLights": 0,
+      "Detailed_Active_Lights": [
+        {
+          "Name": "SpotLight_UAID_2C4D54454AF3F3BF02_1621626959",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": true,
+          "AttenuationRadius": 20000,
+          "VolumetricScattering": 4
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF3F3BF02_1622204439",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 4981.65,
+          "VolumetricScattering": 0
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF3F3BF02_1621989295",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 2805.09,
+          "VolumetricScattering": 0
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF398C002_1110132285",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 2805.09,
+          "VolumetricScattering": 0
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF3F3BF02_1623027283",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 1659.77,
+          "VolumetricScattering": 0
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF3F3BF02_1622005308",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 1659.77,
+          "VolumetricScattering": 0
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF3F3BF02_1623033288",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 1659.77,
+          "VolumetricScattering": 0
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF39DC002_2026701381",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 1659.77,
+          "VolumetricScattering": 0
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF3F3BF02_1622607867",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 1659.77,
+          "VolumetricScattering": 0
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF3F3BF02_1623034289",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 1659.77,
+          "VolumetricScattering": 0
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF3F3BF02_1623026282",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 1659.77,
+          "VolumetricScattering": 0
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF329C202_1521780897",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 1659.77,
+          "VolumetricScattering": 0
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF3F3BF02_1622715005",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 1659.77,
+          "VolumetricScattering": 0
+        },
+        {
+          "Name": "PointLight_UAID_2C4D54454AF3F3BF02_1623028284",
+          "Type": "PointLight",
+          "Mobility": "Static",
+          "CastsShadow": false,
+          "AttenuationRadius": 1659.77,
+          "VolumetricScattering": 0
+        }
+      ]
+    },
+    "Scalability_And_CVars": {
+      "GlobalIlluminationMethod": 1,
+      "ReflectionMethod": 1,
+      "VirtualShadowMapsEnabled": 1,
+      "AntiAliasingMethod": 4,
+      "ScreenPercentage": 100
+    },
+    "PostProcess_Analysis": {
+      "ActivePostProcessSources": [
+        {
+          "Source": "EnvironmentVolume: PostProcessVolume_UAID_08BFB8E29E346AC502_1248165657",
+          "IsUnbound": true,
+          "OverriddenSettings": {
+            "LumenReflectionQuality": 0.5
+          }
+        },
+        {
+          "Source": "PlayerCamera: FirstPersonCamera",
+          "OverriddenSettings": "None"
+        }
+      ]
+    },
+    "Texture_Analysis": {
+      "Top5_Heaviest_Textures": [
+        {
+          "Name": "FaceNormal_WM1",
+          "Size_MB": 85.38,
+          "Resolution": "8192x8192",
+          "Compression": "TC_Normalmap",
+          "LODBias": 0
+        },
+        {
+          "Name": "btm_slacks_N",
+          "Size_MB": 85.38,
+          "Resolution": "8192x8192",
+          "Compression": "TC_Normalmap",
+          "LODBias": 0
+        },
+        {
+          "Name": "FaceNormal_MAIN_LOD2",
+          "Size_MB": 85.38,
+          "Resolution": "8192x8192",
+          "Compression": "TC_Normalmap",
+          "LODBias": 0
+        },
+        {
+          "Name": "FaceNormal_MAIN_LOD1",
+          "Size_MB": 85.38,
+          "Resolution": "8192x8192",
+          "Compression": "TC_Normalmap",
+          "LODBias": 0
+        },
+        {
+          "Name": "FaceNormal_MAIN_LOD",
+          "Size_MB": 85.38,
+          "Resolution": "8192x8192",
+          "Compression": "TC_Normalmap",
+          "LODBias": 0
+        }
+      ]
+    }
+  }
+}
